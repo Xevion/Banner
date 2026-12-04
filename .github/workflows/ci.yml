@@ -109,7 +109,7 @@ jobs:
     timeout-minutes: 10
     services:
       postgres:
-        image: postgres:18-alpine
+        image: postgres:19-alpine
         env:
           POSTGRES_USER: banner
           POSTGRES_PASSWORD: banner
@@ -385,7 +385,7 @@ jobs:
       # dedicated action. Tool versions for the docs gate live in one place as a result.
       # Scoped: mise.toml also pins bun, helm, kubectl and the rest, none of which this job
       # needs. node comes along because markdownlint-cli2 resolves through the npm backend.
-      - uses: jdx/mise-action@c2a87611a18de5b3828c5652fe268e992400cb5c # v4.3.0
+      - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
           install_args: node dprint markdownlint-cli2 lychee
 
